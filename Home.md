@@ -1,7 +1,7 @@
 **IN CLASS ASSIGNMENT 1**
 
 **Steps to clone:
-1. `git clone https://architkhullar19@bitbucket.org/apate190/inclass01.git`
+1. `git clone https://github.com/architkhullar/AdvancedMad_Project1.git`
 2. Open the android project in the Android Studio using the root repository InClass01, to run the Client side.**
 
 
